@@ -13,6 +13,7 @@
 
 ## Featured Project
 - [E-Commerce Database Design](https://github.com/mariemtamim/ecommerce-database-design): a flat spreadsheet redesigned into a normalized (3NF) PostgreSQL database
+- [Sales & Profit Dashboard](https://github.com/mariemtamim/sales-dashboard-power-BI): a Power BI dashboard analyzing sales, profit and tax across six US states
 
 ## Let's connect
 - [Upwork](https://www.upwork.com/freelancers/~01bcd24f14c9dadd59)
