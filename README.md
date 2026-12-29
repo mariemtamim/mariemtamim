@@ -9,12 +9,13 @@
 
 ## Tools
 `Excel` `Power BI` `SQL` `PostgreSQL`
+- [E-Commerce Database Design](https://github.com/mariemtamim/ecommerce-database-design): a flat spreadsheet redesigned into a normalized (3NF) PostgreSQL database
 
 ## Let's connect
 - [Upwork](https://www.upwork.com/freelancers/~01bcd24f14c9dadd59?mp_source=share)
 - [LinkedIn](www.linkedin.com/in/mariem-tamim-6939bb269)
 - ## Featured Project
-- [E-Commerce Database Design](https://github.com/mariemtamim/ecommerce-database-design): a flat spreadsheet redesigned into a normalized (3NF) PostgreSQL database
+
 <!--
 **mariemtamim/mariemtamim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
