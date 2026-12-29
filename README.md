@@ -8,7 +8,7 @@
 - 💡 Turn data into insights that support decisions
 
 ## Tools
-`Excel` `Power BI`
+`Excel` `Power BI` `SQL` `PostgreSQL`
 
 ## Let's connect
 - [Upwork](https://www.upwork.com/freelancers/~01bcd24f14c9dadd59?mp_source=share)
